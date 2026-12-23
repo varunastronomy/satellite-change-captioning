@@ -1,8 +1,14 @@
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="Satellite Change Captioning · Evaluate directional captions on dated image pairs and reversed controls.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
+
 # Satellite Change Captioning
 
 Directional captions from satellite image pairs.
 
-![Satellite imagery and pilot summary](assets/cover.webp)
+[Satellite imagery and pilot summary](assets/cover.webp)
 
 ## Results
 
